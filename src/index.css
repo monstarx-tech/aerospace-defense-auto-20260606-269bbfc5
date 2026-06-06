@@ -1,0 +1,18 @@
+:root {
+  --color-bg: #05070B;
+  --color-text: #E5E8F0;
+  --color-accent: #6EE7FF;
+  --color-secondary: #1B2331;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'IBM Plex Sans', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cormorant Garamond', serif;
+}
